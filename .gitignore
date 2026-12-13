@@ -1,0 +1,17 @@
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Flask instance folder
+instance/
+
+# Environment variables and secrets
+.env
+
+# Local SQLite database
+todo.db
